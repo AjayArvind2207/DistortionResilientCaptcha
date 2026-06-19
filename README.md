@@ -8,9 +8,9 @@ A hybrid OpenCV + PyTorch pipeline for reading variable-length CAPTCHAs containi
 - **Adaptive binarization:** uses Gaussian adaptive thresholding to handle uneven backgrounds and contrast.
 - **Robust character segmentation:** tries connected components first, then smoothed vertical projection, with equal-width slicing as a fallback.
 - **Shape-preserving preprocessing:** resizes each crop while maintaining aspect ratio, pads it to a square, and normalizes grayscale values.
-- **Character-level CNN:** three convolution blocks with ReLU, batch normalization, pooling, adaptive average pooling, and dropout classify 36 alphanumeric classes..
+- **Character-level CNN:** three convolution blocks with ReLU, batch normalization, pooling, adaptive average pooling, and dropout classify 36 alphanumeric classes.
 
-CLAHE contrast enhancement, bilateral denoising, morphological cleanup, and stronger data augmentation were also explored; the simpler preprocessing path performed better in the final run.
+CLAHE contrast enhancement, bilateral denoising, morphological cleanup, and stronger data augmentation were also explored. However, the simpler preprocessing path performed better in the final run.
 
 ## Results
 
